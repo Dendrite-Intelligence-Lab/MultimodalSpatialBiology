@@ -1,0 +1,20 @@
+# Dữ liệu tải từ Zenodo (nhiều GB, tải lại bằng DataDownload.ipynb)
+data/
+*.zip
+*.part
+
+# File rác của macOS
+__MACOSX/
+.DS_Store
+._*
+
+# Python và Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Cấu hình cá nhân
+.env
+.vscode/
